@@ -3,7 +3,7 @@
 <p align="center"><strong>Computer Engineering Student · Kocaeli University</strong></p>
 
 <p align="center">
-  <img src="./assets/name-code.svg" width="620" alt="print(&quot;Şeyma İnan&quot;)" />
+  <img src="./assets/tech-typing.svg" width="620" alt="C | Java | Python · Algorithms | Data Structures · Object-Oriented Programming" />
 </p>
 
 ---

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220">
+<defs><linearGradient id="sky"><stop stop-color="#10162c"/><stop offset="1" stop-color="#38305c"/></linearGradient></defs>
+<rect width="960" height="220" rx="18" fill="url(#sky)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#fafaff">
+<text x="48" y="60" font-size="15" letter-spacing="4" fill="#78e4db">ROBOTICS / ROS 2</text>
+<text x="45" y="127" font-size="58" font-weight="700">Şeyma İnan</text>
+<text x="48" y="170" font-size="21" fill="#d4cef9">Computer Engineering · Kocaeli University</text></g>
+<path d="M540 190L653 146 728 171 882 105 960 144V201Q960 220 941 220H540Z" fill="#514579"/>
+<path d="M430 220Q665 153 960 183V201Q960 220 941 220Z" fill="#7563a0"/>
+<g stroke="#85f4df" stroke-width="3" fill="#85f4df" opacity=".65"><path d="M776 67L928 26V108Z" stroke="none" opacity=".15"/><path d="M776 67L928 26"><animateTransform attributeName="transform" type="rotate" values="0 776 67;30 776 67;0 776 67" dur="4s" repeatCount="indefinite"/></path></g>
+<g stroke="#e4deff" stroke-width="6" stroke-linejoin="round" fill="#171932"><path d="M758 112V67M688 160L730 122 758 161 794 122 828 160" fill="none"/>
+<rect x="736" y="52" width="44" height="28" rx="7"/><circle cx="767" cy="66" r="5" stroke="none" fill="#85f4df"/>
+<path d="M670 105H835L810 134H692Z" fill="#9f93ed"/>
+<circle cx="688" cy="162" r="20"/><circle cx="688" cy="162" r="6" stroke="none" fill="#85f4df"/><circle cx="758" cy="162" r="20"/><circle cx="758" cy="162" r="6" stroke="none" fill="#85f4df"/><circle cx="828" cy="162" r="20"/><circle cx="828" cy="162" r="6" stroke="none" fill="#85f4df"/></g></svg>

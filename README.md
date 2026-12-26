@@ -14,7 +14,7 @@
 <tr>
 <td width="60%" valign="top">
 
-I’m a first-year Computer Engineering student at Kocaeli University. I work with C, Java and Python.
+I’m a Computer Engineering student at Kocaeli University. I work with C, Java and Python.
 
 - 🎓 **Education:** Computer Engineering
 - 📍 **University:** Kocaeli University, Türkiye

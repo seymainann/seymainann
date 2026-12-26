@@ -2,32 +2,7 @@
 
 ## Hakkımda
 
-<table>
-<tr>
-<td width="53%" valign="middle">
-
-Bir algoritmayı öğrenirken önce küçük bir örnek yazıp çalıştırmayı seviyorum. Sonra girdileri değiştirip sonucun nasıl değiştiğine bakıyorum.
-
-C ile veri yapıları üzerinde çalışıyor, Java ile masaüstü uygulamaları geliştiriyorum. Yapay zekâ ve gömülü yazılımla ilgileniyorum.
-
-</td>
-<td width="47%" valign="middle">
-
-```c
-// seyma.c
-const char *ilgi_alanlari[] = {
-    "Yapay zekâ",
-    "Gömülü yazılım"
-};
-
-const char *yontem[] = {
-    "Dene", "Test et", "İyileştir"
-};
-```
-
-</td>
-</tr>
-</table>
+Gömülü yazılım ve yapay zekâyla ilgileniyorum. Üniversitede en çok yapmak istediğim şeylerden biri, bir ekiple birlikte teknoloji yarışmalarına katılmak ve geliştirdiğimiz yazılımı sahada denemek.
 
 ## Tech Stack
 

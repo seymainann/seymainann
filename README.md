@@ -48,8 +48,8 @@ const struct Student me = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
-    <img src="./assets/stack-light.svg" width="760" alt="Programlama dilleri: C, Java, Python. Geliştirme araçları: VS Code, Eclipse, Code::Blocks, Git, GitHub. İşletim sistemleri: Windows ve Ubuntu." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg?v=66008aa5" />
+    <img src="./assets/stack-light.svg?v=2333cfed" width="760" alt="Programlama dilleri: C, Java, Python. Geliştirme araçları: VS Code, Eclipse, Code::Blocks, Git, GitHub. İşletim sistemleri: Windows ve Ubuntu." />
   </picture>
 </p>
 

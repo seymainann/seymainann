@@ -3,7 +3,7 @@
 <p align="center"><strong>Bilgisayar Mühendisliği · Kocaeli Üniversitesi</strong></p>
 
 <p align="center">
-  <img src="./assets/typing.svg" width="620" alt="Yapay Zekâ | Gömülü Yazılım" />
+  <img src="./assets/languages.svg" width="620" alt="C | Java | Python" />
 </p>
 
 ---

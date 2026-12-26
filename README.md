@@ -3,7 +3,7 @@
 <p align="center"><strong>Computer Engineering Student · Kocaeli University</strong></p>
 
 <p align="center">
-  <img src="./assets/tech-typing.svg" width="620" alt="C | Java | Python · Algorithms | Data Structures · Object-Oriented Programming" />
+  <img src="./assets/student-typing.svg" width="620" alt="Computer Engineering Student · Software Development · Algorithms &amp; Data Structures" />
 </p>
 
 ---

@@ -1,13 +1,20 @@
-<img src="./assets/profile.svg" width="100%" alt="Şeyma İnan — Kocaeli Üniversitesi, Bilgisayar Mühendisliği" />
+<h1 align="center">Şeyma İnan</h1>
 
-## Hakkımda
-
-Gömülü yazılım ve yapay zekâyla ilgileniyorum. Üniversitede en çok yapmak istediğim şeylerden biri, bir ekiple birlikte teknoloji yarışmalarına katılmak ve geliştirdiğimiz yazılımı sahada denemek.
-
-## Tech Stack
+<p align="center"><strong>Bilgisayar Mühendisliği · Kocaeli Üniversitesi</strong></p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="760" alt="Programlama dilleri: C, Java, Python. Geliştirme araçları: VS Code, Eclipse, Git, GitHub. İşletim sistemleri: Windows ve Ubuntu." />
+  <img src="./assets/typing.svg" width="620" alt="Yapay Zekâ | Gömülü Yazılım" />
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
+    <img src="./assets/stack-light.svg" width="760" alt="Programlama dilleri: C, Java, Python. Geliştirme araçları: VS Code, Eclipse, Git, GitHub. İşletim sistemleri: Windows ve Ubuntu." />
+  </picture>
 </p>
 
 ---

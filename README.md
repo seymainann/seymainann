@@ -18,7 +18,7 @@ I’m a first-year Computer Engineering student at Kocaeli University. I work wi
 
 - 🎓 **Education:** Computer Engineering
 - 📍 **University:** Kocaeli University, Türkiye
-- 💻 **Tools:** VS Code, Eclipse, Git
+- 💻 **Tools:** VS Code, Eclipse, Code::Blocks, Git
 - 🌐 **Languages:** Turkish and English
 
 </td>
@@ -49,7 +49,7 @@ const struct Student me = {
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
-    <img src="./assets/stack-light.svg" width="760" alt="Programlama dilleri: C, Java, Python. Geliştirme araçları: VS Code, Eclipse, Git, GitHub. İşletim sistemleri: Windows ve Ubuntu." />
+    <img src="./assets/stack-light.svg" width="760" alt="Programlama dilleri: C, Java, Python. Geliştirme araçları: VS Code, Eclipse, Code::Blocks, Git, GitHub. İşletim sistemleri: Windows ve Ubuntu." />
   </picture>
 </p>
 

@@ -1,16 +1,14 @@
-## Hi there 👋
+![Şeyma İnan · Kocaeli Üniversitesi Bilgisayar Mühendisliği · Robotik ve ROS 2](./rover.svg)
 
-<!--
-**seymainann/seymainann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+KOU ROVER takımındayım. ROS 2 ile bir robotun çevresini nasıl algıladığını ve hareket ettiğini öğreniyorum. Gazebo’da tekerlek hareketlerini ve LiDAR sensörünü deniyor, RViz’de robotun parçalarının birbirine göre konumlarını inceliyorum.
 
-Here are some ideas to get you started:
+**İlgi alanlarım** · Otonom sistemler, gömülü yazılım ve yapay zekâ
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Kullandığım diller ve araçlar** · `C` · `Java` · `Python` · `ROS 2 Humble` · `Gazebo` · `RViz` · `Ubuntu`
+
+## Programlama Laboratuvarı
+
+| Proje | Araştırdığım soru |
+| --- | --- |
+| **Teknik Destek Simülasyonu** · C | Dört teknisyene işleri farklı sıralarda dağıtmak bekleme sürelerini nasıl etkiler? |
+| **Fay Atlası** · Java | Bir deprem senaryosunda yollar kapandığında hangi mahallelere yardım ulaşabilir? |

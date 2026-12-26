@@ -3,7 +3,7 @@
 <p align="center"><strong>Bilgisayar Mühendisliği · Kocaeli Üniversitesi</strong></p>
 
 <p align="center">
-  <img src="./assets/languages.svg" width="620" alt="C | Java | Python" />
+  <img src="./assets/name-code.svg" width="620" alt="print(&quot;Şeyma İnan&quot;)" />
 </p>
 
 ---

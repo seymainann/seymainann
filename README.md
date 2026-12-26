@@ -3,7 +3,7 @@
 <p align="center"><strong>Computer Engineering Student · Kocaeli University</strong></p>
 
 <p align="center">
-  <img src="./assets/student-typing.svg" width="620" alt="Computer Engineering Student · Software Development · Algorithms &amp; Data Structures" />
+  <img src="./assets/profile-cycle.svg" width="620" alt="Software Development · Algorithms | Data Structures · Learning by Building. · while (curious) { learn(); }" />
 </p>
 
 ---
